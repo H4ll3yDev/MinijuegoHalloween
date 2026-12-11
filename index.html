@@ -7,7 +7,61 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Creepster&family=Nosifer&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="styles.css">
     <title>Juego del Ahorcado</title>
-    <link rel="icon" type="image/png" href="imagen/calabaza-de-halloween.png">
+    <link rel="icon" type="image/png" href="imagen/favicon-halloween.svg">
 </head>
+
+<body>
+    <main>
+        <div id="caja">
+            <div id="caja">
+                <h2>Categoría:</h2>
+            <p id="categoria"></p>
+            <div class="caja2">
+                <p class="sub" id="info"></p>
+                <p class="sub" id="info"></p>
+            </div>
+            <svg viewBox="0 0 200 220" role="img" aria-label="Dibujo del ahorcado">
+                <path class="g" d="M20 210H110M50 210V20H140V45M50 50L75 20" />
+                <circle class="p" cx="140" cy="62" r="17" />
+                <path class="p" d="M140 79V135" />
+                <path class="p" d="M140 92L118 118" />
+                <path class="p" d="M140 92L162 118" />
+                <path class="p" d="M140 135L120 172" />
+                <path class="p" d="M140 135L160 172" />
+            </svg>
+            <div id="word" aria-live="polite"></div>
+            <div id="msg" role="status"></div>
+            <p class="pista" id="pista"></p>
+            <div id="kb"></div>
+            <div id="contenedor">
+    <button id="new-btn">Nuevo juego</button>
+    <button id="pista-btn">Pista</button>
+    <button id="reglas-btn">Reglas</button>
+</div>
+
+<div id="ventana-reglas" hidden>
+    <div id="contenido-reglas">
+        <h2>Reglas del Ahorcado:</h2>
+        <ul>
+            <li>Adivina la palabra secreta letra por letra.</li>
+            <li>Cada acierto revela las letras correspondientes.</li>
+            <li>Cada error suma un fallo.</li>
+            <li>Tienes un máximo de 6 fallos.</li>
+            <li>No puedes seleccionar la misma letra dos veces.</li>
+            <li>Puedes utilizar el botón «Pista» para obtener ayuda después de 3 fallos.</li>
+            <li>Ganas si descubres la palabra antes de cometer 6 fallos.</li>
+            <li>Pierdes si alcanzas los 6 fallos sin adivinarla.</li>
+        </ul>
+
+        <button id="cerrar-reglas">Cerrar</button>
+    </div>
+</div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
